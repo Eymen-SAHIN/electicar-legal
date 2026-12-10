@@ -1,0 +1,8 @@
+:root { color-scheme: light dark; font: 100%/1.6 system-ui, sans-serif; }
+body { margin: 0; padding: 2rem 1rem; }
+main { max-width: 44rem; margin: auto; }
+label { display: block; margin: 1rem 0; }
+input:not([type=checkbox]) { display: block; width: 100%; box-sizing: border-box; }
+input, button { font: inherit; padding: .5rem; }
+button { margin-top: .5rem; }
+#status { font-weight: 600; }

@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="tr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src https://smvxnidkbspdvrqbsnid.supabase.co; base-uri 'none'; form-action 'none'">
+<title>ElectiCar Hesap ve Veri Silme</title>
+<link rel="stylesheet" href="styles.css">
+<script defer src="delete-account.js"></script>
+<main data-publishable-key="sb_publishable_sMwXrNxrKU1S0zEV36lhrg_R7Pjnoqc"></main>
+  <h1>ElectiCar hesabını ve verilerini sil</h1>
+  <p>Bu form, ElectiCar hesabınızın ve ilişkili verilerin silinmesi için doğrulanmış bir talep oluşturur. Silinen hesap geri yüklenemez. Açık işlemler ve hukuken saklanması gereken kayıtlar ayrıca değerlendirilir.</p>
+  <form method="post">
+    <label>E-posta <input name="email" type="email" autocomplete="username" maxlength="254" required></label>
+    <label>Parola <input name="password" type="password" autocomplete="current-password" maxlength="1024" required></label>
+    <label class="confirm"><input name="confirm" type="checkbox" required> Hesabımın ve ilişkili verilerimin silinmesini istiyorum.</label>
+    <button type="submit" disabled>Silme talebi gönder</button>
+  </form>
+  <p id="status" role="status"></p>
+  <p>Hesabınıza erişemiyorsanız <a href="mailto:muheysah@gmail.com">ElectiCar gizlilik iletişimine</a> yazın.</p>
+  <a href="privacy.html">Gizlilik politikası</a>
+</main>
+</html>
